@@ -1,5 +1,10 @@
 # Release history
 
+## 1.88.0+ua.2 — 2026-12-27
+
+- Search machine-read Ukrainian, Moldovan and Polish registers with Nyshporka. The new `nyshporka.md` covers its catalogue, official connector and local command, with consent rules, query costs and limits.
+- Add `scripts/nyshporka.py`: review a saved `nysh search --json` response offline, flag partial or stale coverage and prepare leads for the case registers. A refused search is never treated as an empty result.
+
 ## 1.88.0+ua.1 — 2026-12-27
 
 Additions in the [olbychos fork](https://github.com/olbychos/ex-ussr-kinship-research), based on 1.88.0. Keep them when updating from the canonical repository.

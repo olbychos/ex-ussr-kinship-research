@@ -103,6 +103,7 @@ references/
   seed-sources.md                дібрані початкові джерела з класами надійності
   field-lessons.md               практичні уроки реальної справи
   changelog.md                   історія випусків
+  nyshporka.md                   Нишпорка: прочитані машиною книги, конектор, локальний пошук і згода
   photo-search.md                пошук, ідентифікація, датування та зберігання фотографій
   habsburg-galicia-bukovina.md   Галичина й Буковина за Габсбургів і після
   chechnya-deportation.md        чеченські сім'ї: депортація 1944 року, спецпоселення, імена й перейменовані села
@@ -120,7 +121,7 @@ references/
 assets/                          приймання матеріалів, CSV-реєстри, шаблон підсумкового звіту,
                                  шаблон README фотографій, стану дослідження та читабельного PDF (report-pdf.template.html)
 scripts/                         init_case.py, hash_artifact.py, audit_evidence.py, build_pdf.py
-                                 familysearch.py, gwar.py, register_search.py і спільні локальні модулі аналізу
+                                 familysearch.py, gwar.py, register_search.py, nyshporka.py і спільні локальні модулі аналізу
 evals/discovery-and-logic.yaml   тестові сценарії активації та міркування
 tests/                           модульні тести (python3 -m unittest discover -s tests)
 ```

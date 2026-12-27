@@ -13,7 +13,7 @@ Details and dated access notes for most entries are in `seed-sources.md` (search
 | Deported from Ukraine, 1940s–1950s | МВД information centres | [MVS deportation lists](https://mvs.gov.ua/galuzevii-derzavnii-arxiv-mvs-ukrayini/ocifrovana-pamiat/deportaciia-naselennia-z-teritoriyi-ukrayini-1940-1950-ti-roki), ГДА МВС request |
 | Ukrainian liberation movement | none equivalent | [avr.org.ua](https://avr.org.ua/), [OUN archive](https://ounuis.info/) |
 | Holodomor victims, 1932–1933 | none equivalent | [victimsholodomor.org.ua](https://victimsholodomor.org.ua/), Національна книга пам'яті (oblast volumes) |
-| Births, marriages, deaths before the 1920s | «Яндекс Поиск по архивам», ГИС УИАД | Oblast archive sites, Archium portals, `Duck Inspector`, `Вікіджерела: указатель «Архів:…»`, FamilySearch Ukraine collections |
+| Births, marriages, deaths before the 1920s | «Яндекс Поиск по архивам», ГИС УИАД | Oblast archive sites, Archium portals, Nyshporka's pool of machine-read books (`nyshporka.md`), `Duck Inspector`, `Вікіджерела: указатель «Архів:…»`, FamilySearch Ukraine collections |
 | Surname distribution, indexed residents | forum and tree indexes | [PRA.IN.UA](https://pra.in.ua/uk), [Корені](https://koreni.org.ua/), UaRoots, Ridni when reachable |
 | Newspapers | Russian press collections | [LIBRARIA](https://libraria.ua/) |
 | World War I casualties and prisoners | gwar.mil.ru | No equivalent national name database is recorded here. Use parish death entries, LIBRARIA, and for Galicia, Bukovina and Transcarpathia the Austro-Hungarian routes in `habsburg-galicia-bukovina.md` |

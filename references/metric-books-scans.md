@@ -28,7 +28,7 @@ If the event still lacks a usable entry, follow the incident, household or legal
 
 ## Searching a register
 
-Before starting a new batch, identify the exact copy, section and dates. Check saved page text, tables and earlier downloads, then relevant shared indexes or transcriptions (for Ukraine see `regional-source-routes.md`, including Супряга). Search by call number and locality as well as title. Distinguish a catalogue search from a search **inside** a book. Check the provider's access, retention and training terms before sending queries. Keep private family data local unless authorized.
+Before starting a new batch, identify the exact copy, section and dates. Check saved page text, tables and earlier downloads, then relevant shared indexes or transcriptions (for Ukraine see `regional-source-routes.md`, including Супряга, with routes in `nyshporka.md`). Search by call number and locality as well as title. Distinguish a catalogue search from a search **inside** a book. Check the provider's access, retention and training terms before sending queries. Keep private family data local unless authorized.
 
 Compare processed pages with the needed section. A provider's count can include covers or duplicate frames and says nothing about name retrieval. Check known entries by eye and try their observed spelling variants. If retrieval fails, inspect the transcription, layout and image before changing search terms or reprocessing. Prioritize missing or unreliable pages and their neighbors. Preserve the earlier text and the link to the original. Two readings of one scan are one source.
 
