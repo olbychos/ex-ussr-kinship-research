@@ -78,6 +78,15 @@ For the 1760s–1770s try AGAD’s [Archiwum Tyzenhauzów](https://www.szukajwar
 | Follow oblast, partisan unit, captivity or burial leads back to the volume | `Электронная Книга Памяти Украины 1941–1945` |
 | Find file references for a place among contributed machine readings | `Супряга (Нишпорка): каталог машинно прочитанных дел` |
 | Find estate inventories bound inside other files | `Inventarium: указатель имений и инвентарей` |
+| Find Galician Roman Catholic registers by county | `ЦДІАЛ: каталог метричних книг римо-католицьких парафій Галичини (1600–1946)` |
+| Find Orthodox registers from Galicia, Volhynia or the Chełm region | `ЦДІАЛ: каталог метричних книг православних парафій` |
+| Find Volhynian registers of the 1930s and 1940s | `Державний архів Волинської області: доповнення до каталогу метричних книг` |
+| Check Ternopil parish registers | `Державний архів Тернопільської області` |
+| Check indexed Ternopil church books | `FamilySearch: Ukraine, Ternopil, Church Books, 1828–1921` |
+| Identify Chernivtsi fonds for northern Bukovina and Khotyn | `Державний архів Чернівецької області: анотований реєстр описів, т. 1` |
+| Request a repression file from the former KGB archive | `Галузевий державний архів СБУ: путівник і запит` |
+| Find registers of former eastern Polish lands still held by a Warsaw registry office | `USC m.st. Warszawy: Sekcja Ksiąg Zabużańskich` |
+| Follow Ukrainian and Lemko families moved within Poland in 1947 | `IPN: списки переселённых в ходе акции «Висла», 1947` |
 
 ### Черниговская губерния / Chernihiv Governorate, including parts of present-day Bryansk Oblast
 

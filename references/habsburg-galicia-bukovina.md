@@ -57,12 +57,12 @@ House numbers, owners, acreage and subdivision among heirs can distinguish names
 |---|---|
 | Austrian-period Galician Greek Catholic, Roman Catholic and Jewish registers | ЦДІАЛ (Lviv) and its online register catalogues. Some volumes are on FamilySearch, in parishes or in Poland. |
 | Northern Bukovina registers | State Archive of Chernivtsi Oblast. Check inventories and the FamilySearch catalogue by volume. |
-| Southern Bukovina registers | Romanian archives and parishes at the event location. Verify jurisdiction and survival separately. |
+| Southern Bukovina registers | Romanian archives and parishes at the event location. Verify jurisdiction and survival separately. See `romania-moldova.md` §3. |
 | Interwar Polish and Romanian registers | The same regional archives. Later civil books may remain with ЗАГС/ДРАЦС. |
 | Galicia before 1772 (Polish–Lithuanian Commonwealth) | AGAD (Warsaw), ЦДІАЛ or another archive identified by the record creator. Bukovina had a different history. |
 | Fassions and cadastres | ЦДІАЛ and district archives. |
 | Habsburg conscription and personnel records | Kriegsarchiv and successor-state archives. Verify survival and fonds under section 4. |
-| Roman Catholic registers (partial) | ЦДІАЛ, AGAD, regional archives and parishes. Use Matricula only when its catalogue includes the parish. |
+| Roman Catholic registers (partial) | ЦДІАЛ, AGAD, regional archives and parishes. For the AGAD, Warsaw registry office and Ukrainian split see `poland-online.md` §2. Use Matricula only when its catalogue includes the parish. |
 | 1939–1941 deportations and repression | Regional publications of SBU branch archives, e.g. «Нескорена Буковина» in `seed-sources.md`. See section 3 of `field-lessons.md`. |
 
 ## 8. Reading records

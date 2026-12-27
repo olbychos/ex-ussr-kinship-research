@@ -1,5 +1,15 @@
 # Release history
 
+## 1.88.0+ua.1 — 2026-12-27
+
+Additions in the [olbychos fork](https://github.com/olbychos/ex-ussr-kinship-research), based on 1.88.0. Keep them when updating from the canonical repository.
+
+- Search Ukrainian sources and spellings first for anyone linked to present-day Ukraine, then the Russian or union-wide counterpart. The new `ukraine-online.md` pairs sources by question, lists starting points for oblast archives and explains requests to ГДА СБУ.
+- Add `poland-online.md`: indexes by partition, the split of eastern registers between AGAD, a Warsaw registry office and Ukraine, resettlement in 1944–1947, and military and IPN files.
+- Add `romania-moldova.md`: custodians by place and date, civil acts, Romanian army service and Moldovan war dead.
+- Add `reni-giurgiulesti-lower-danube.md`: archives, file numbers and spellings for Reni, Giurgiulești, Găvănoasa, Cahul and Izmail.
+- Add Ukrainian, Polish, Moldovan and Romanian entries to `seed-sources.md`, with a new section for Romania. Each entry states what was opened and what was not. Extend the Deportari.org note.
+
 ## 1.88.0 — 2026-12-26
 
 - Distinguish the Trans-Baikal household survey from the imperial census. Compare both sides of each sheet and check monthly parish totals against missed or partly read entries. ([#583](https://github.com/DenisSergeevitch/ex-ussr-kinship-research/pull/583), [#599](https://github.com/DenisSergeevitch/ex-ussr-kinship-research/pull/599))

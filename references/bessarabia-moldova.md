@@ -74,7 +74,7 @@ Scribes may give a second surname or nickname (“Х, он же Y”). Preserve 
 | Register scans | FamilySearch “Moldova, Church Books, 1811–1936”. Browse by place and year. Compare reference and volume contents with ANA's inventory and the title page. Check index and image access by volume (`familysearch-indexes.md`). |
 | Revision lists and estate records | ANA, Bessarabian Treasury Chamber (ф. 134). Also FamilySearch “Moldova, Poll Tax Census (Revision Lists) and Census Lists, 1796–1917”, with references such as `134-2-690`. |
 | Certificate from a parish register | ANA's route for certificates of birth, marriage or death, 1820–1924, in `seed-sources.md`. Availability of the service does not establish a public name search or scans. |
-| Interwar Romanian records | ANA and some fonds in Arhivele Naționale ale României. Verify the fonds in its inventory. |
+| Interwar Romanian records | ANA and some fonds in Arhivele Naționale ale României. Verify the fonds in its inventory. For civil acts still with ASP, war dead and Romanian army service see `romania-moldova.md`. |
 | Khotyn district after 1940 | State Archive of Chernivtsi Oblast (check). ANA inventories 19 and 34 of fonds 211. |
 | Podolia, Kherson and the Moldavian ASSR | Ukrainian oblast archives. Use Duck Inspector for references and online copies. |
 

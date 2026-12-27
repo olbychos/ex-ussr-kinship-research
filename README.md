@@ -177,6 +177,10 @@ references/
   chechnya-deportation.md        Chechen families: 1944 deportation, special settlement, names and renamed villages
   germany-forced-labour.md       Forced labourers in Germany 1941-1945: Arolsen Archives and German civil registers
   orphans-guardianship-adoption.md  Orphans, guardianship, children's homes, FZO schools and adoption: records by period
+  ukraine-online.md              Ukrainian sources first: paired databases, oblast archives, repression files
+  poland-online.md               Polish indexes, eastern-land registers, resettlement, military and IPN files
+  romania-moldova.md             Romania and Moldova: custodians, civil acts, army service, war dead
+  reni-giurgiulesti-lower-danube.md  Reni, Izmail, Cahul and the lower Danube: archives and file numbers
   bessarabia-moldova.md          Bessarabia, Moldova, MASSR and the Dniester borderland
   lithuania-belarus.md           Roman Catholic parish and consistory routes in historical Lithuanian–Belarusian lands
   estonia.md                     Estonia: parish books, surname index, revision lists, family registers, memorial books, cemeteries
