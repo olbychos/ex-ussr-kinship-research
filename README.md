@@ -172,6 +172,7 @@ references/
   regional-routes-mari-pavlodar-uzbekistan.md  regional routes for Mari El, Pavlodar and Uzbekistan
   armenia-south-caucasus.md      Armenia and the South Caucasus: names, communities and archives
   latvia.md                      Latvia: finding church books, revision lists and other records in Raduraksti
+  nyshporka.md                   Nyshporka: machine-read registers, connector, local search and consent
   uaroots.md                     UaRoots: from catalog or index to record
   habsburg-galicia-bukovina.md   Galicia and Bukovina under the Habsburgs and after
   chechnya-deportation.md        Chechen families: 1944 deportation, special settlement, names and renamed villages
@@ -198,6 +199,7 @@ scripts/                         init_case.py, hash_artifact.py, audit_evidence.
                                  register_add.py (append register rows with next free ID and reference checks)
                                  build_register_db.py (optional private SQLite snapshot of case registers)
                                  familysearch.py, gwar.py, register_search.py, scan_montage.py (needs Pillow)
+                                 nyshporka.py (review saved Nyshporka searches and prepare leads)
                                  htr_search.py (fuzzy name search in recognized page text)
                                  table_index.py (search and group rows in local CSV/XLSX/JSON indexes)
                                  kinship_charts.py (optional SVG charts from the registers)
